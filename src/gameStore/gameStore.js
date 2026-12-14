@@ -3,7 +3,7 @@ import { gameSliceReducer, playerSliceReducer} from './gameSlices';
 import  thunkMiddleWare  from 'redux-thunk';
 import { createBrowserHistory } from 'history'
 import { connectRouter, routerMiddleware } from 'connected-react-router'
-import 'firebase/firestore';
+import 'firebase/compat/firestore';
 import { reduxFirestore, getFirestore } from 'redux-firestore';
 import {  firebaseReducer } from 'react-redux-firebase';
 import { firestoreReducer } from 'redux-firestore';
