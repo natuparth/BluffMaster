@@ -9,7 +9,7 @@ import {  firebaseReducer } from 'react-redux-firebase';
 import { firestoreReducer } from 'redux-firestore';
 import fbConfig from '../Firebase';
 import { persistStore, persistReducer } from 'redux-persist'
-import storage from 'redux-persist/lib/storage'
+import storage from 'redux-persist/es/storage'
 
 export const history = createBrowserHistory();
 
@@ -43,7 +43,7 @@ const persistedReducer = persistReducer(persistConfig, rootReducer)
       middleware: [thunkMiddleWare.withExtraArgument({ getFirestore}), routerMiddleware(history)],
   
    enhancers:[reduxFirestore(fbConfig)],
-      devTools: process.env.NODE_ENV !== 'production'
+      devTools: !import.meta.env.PROD
     });
     export const persistor = persistStore(store)
    

@@ -1,4 +1,5 @@
 import React from "react";
+import { avatarSrc } from '../../assets/avatars';
 import "./playerlayout.css";
 import "./game.css";
 import {FontAwesomeIcon} from '@fortawesome/react-fontawesome';
@@ -40,7 +41,7 @@ export function PlayerLayout(props) {
          <div className={clsName}>
            <div className="nested-grid">
           { <div className="box-1">
-          { <img src={require('../../assets/AVATAR/image_part_0'+avatar+'.jpg')}></img> }
+          { <img src={avatarSrc('0'+avatar)}></img> }
             </div> }
 
             <div
