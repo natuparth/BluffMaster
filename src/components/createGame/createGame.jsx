@@ -1,4 +1,5 @@
 import React from "react";
+import { avatarSrc } from '../../assets/avatars';
 import { Dot } from 'react-animated-dots';
 import firebase from "../../Firebase";
 import {ranks, suits} from  "../globals/globalVariables";
@@ -80,7 +81,7 @@ const historyarr = history;
          <div className="div3" onClick={avatarPickerPopupHandler}>
          
          { avatar === 0 ? <div><h4>Pick an Avatar</h4>
-         <FontAwesomeIcon icon={faCameraRetro} size="2x" color="white"/></div> : <img src={require('../../assets/AVATAR/image_part_0'+avatar+'.jpg')}></img>}
+         <FontAwesomeIcon icon={faCameraRetro} size="2x" color="white"/></div> : <img src={avatarSrc('0'+avatar)}></img>}
         </div>
         </div>
        
@@ -88,38 +89,38 @@ const historyarr = history;
           <div className="popup_container">
           <div><h3 className='popup_heading'> Choose an avatar</h3></div>
           <div className="popup_grid">
-           <div className='a'><img src={require('../../assets/AVATAR/image_part_001.jpg')}></img>
+           <div className='a'><img src={avatarSrc('001')}></img>
            <input type="radio" value="1" name="gender" onChange={onAvatarPicked}/>
            </div>
-           <div className='b'><img src={require('../../assets/AVATAR/image_part_002.jpg')}></img>
+           <div className='b'><img src={avatarSrc('002')}></img>
            <input type="radio" value="2" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='c'><img src={require('../../assets/AVATAR/image_part_003.jpg')}></img>
+           <div className='c'><img src={avatarSrc('003')}></img>
            <input type="radio" value="3" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='d'><img src={require('../../assets/AVATAR/image_part_004.jpg')}></img>
+           <div className='d'><img src={avatarSrc('004')}></img>
            <input type="radio" value="4" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='e'><img src={require('../../assets/AVATAR/image_part_005.jpg')}></img>
+           <div className='e'><img src={avatarSrc('005')}></img>
            <input type="radio" value="5" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='f'><img src={require('../../assets/AVATAR/image_part_006.jpg')}></img>
+           <div className='f'><img src={avatarSrc('006')}></img>
            <input type="radio" value="6" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='g'><img src={require('../../assets/AVATAR/image_part_007.jpg')}></img>
+           <div className='g'><img src={avatarSrc('007')}></img>
            <input type="radio" value="7" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='h'><img src={require('../../assets/AVATAR/image_part_008.jpg')}></img>
+           <div className='h'><img src={avatarSrc('008')}></img>
            <input type="radio" value="8" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='i'><img src={require('../../assets/AVATAR/image_part_009.jpg')}></img>
+           <div className='i'><img src={avatarSrc('009')}></img>
            <input type="radio" value="9" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='j'><img src={require('../../assets/AVATAR/image_part_010.jpg')}></img>
+           <div className='j'><img src={avatarSrc('010')}></img>
            <input type="radio" value="10" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='k'><img src={require('../../assets/AVATAR/image_part_011.jpg')}></img>
+           <div className='k'><img src={avatarSrc('011')}></img>
            <input type="radio" value="11" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='l'><img src={require('../../assets/AVATAR/image_part_012.jpg')}></img>
+           <div className='l'><img src={avatarSrc('012')}></img>
            <input type="radio" value="12" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='m'><img src={require('../../assets/AVATAR/image_part_013.jpg')}></img>
+           <div className='m'><img src={avatarSrc('013')}></img>
            <input type="radio" value="13" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='n'><img src={require('../../assets/AVATAR/image_part_014.jpg')}></img>
+           <div className='n'><img src={avatarSrc('014')}></img>
            <input type="radio" value="14" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='o'><img src={require('../../assets/AVATAR/image_part_015.jpg')}></img>
+           <div className='o'><img src={avatarSrc('015')}></img>
            <input type="radio" value="15" name="gender" onChange={onAvatarPicked}/></div>
-           <div className='p'><img src={require('../../assets/AVATAR/image_part_016.jpg')}></img>
+           <div className='p'><img src={avatarSrc('016')}></img>
            <input type="radio" value="16" name="gender" onChange={onAvatarPicked}/></div>
           </div>
           </div>
